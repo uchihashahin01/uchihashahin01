@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">Field dossier — Md Shahin Alam (Uchiha Shahin)</title>
+  <desc id="heroDesc">Information Security Administrator at City Bank PLC, CTF Team Lead at ACERGION. Located in Dhaka, Bangladesh.</desc>
+
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#151d27" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F5A524" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#F5A524" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- base + grid -->
+  <rect width="1200" height="340" fill="#0d1117"/>
+  <rect y="34" width="1200" height="248" fill="url(#grid)"/>
+  <rect y="34" width="4" height="248" fill="#F5A524"/>
+
+  <!-- classification strip -->
+  <rect width="1200" height="34" fill="#F5A524"/>
+  <g font-family="'Cascadia Code','JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace" font-size="12.5" font-weight="800" fill="#0d1117" letter-spacing="2.2">
+    <text x="28" y="22">FIELD DOSSIER // SECURITY PROFILE</text>
+    <text x="1172" y="22" text-anchor="end">FILE 01 · TLP:GREEN · REV 2026-12</text>
+  </g>
+
+  <!-- subject block -->
+  <g font-family="'Cascadia Code','JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace">
+    <text x="48" y="86" font-size="12" letter-spacing="3.5" fill="#F5A524" font-weight="700">SUBJECT</text>
+    <line x1="140" y1="82" x2="560" y2="82" stroke="#1f2937" stroke-width="1"/>
+
+    <text x="46" y="152" font-size="60" font-weight="800" fill="#ffffff" letter-spacing="1">MD SHAHIN <tspan fill="#F5A524">ALAM</tspan></text>
+
+    <text x="48" y="186" font-size="18" letter-spacing="4" fill="#58E6D9" font-weight="600">// UCHIHA SHAHIN</text>
+    <rect x="288" y="172" width="10" height="18" fill="#58E6D9">
+      <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.45;0.5;0.95;1" dur="1.2s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="48" y="228" font-size="19" fill="#e6edf3" font-weight="600">Information Security Administrator @ City Bank PLC</text>
+    <text x="48" y="256" font-size="14.5" fill="#8b949e" letter-spacing="1.4">CTF TEAM LEAD @ ACERGION  ·  VAPT  ·  SOC  ·  THREAT HUNTING</text>
+  </g>
+
+  <!-- radar -->
+  <g transform="translate(1024 158)" font-family="'Cascadia Code','JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace">
+    <circle r="88" fill="#0b1016" stroke="#1f2937" stroke-width="1.5"/>
+    <circle r="60" fill="none" stroke="#1f2937" stroke-width="1"/>
+    <circle r="32" fill="none" stroke="#1f2937" stroke-width="1"/>
+    <line x1="-88" y1="0" x2="88" y2="0" stroke="#1f2937" stroke-width="1"/>
+    <line x1="0" y1="-88" x2="0" y2="88" stroke="#1f2937" stroke-width="1"/>
+
+    <g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0" to="360" dur="5s" repeatCount="indefinite"/>
+      <path d="M0 0 L0 -88 A88 88 0 0 1 62.2 -62.2 Z" fill="url(#sweep)"/>
+      <line x1="0" y1="0" x2="0" y2="-88" stroke="#F5A524" stroke-width="2"/>
+    </g>
+
+    <circle cx="34" cy="-44" r="4" fill="#58E6D9">
+      <animate attributeName="opacity" values="0.15;1;0.15" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="-46" cy="22" r="3.2" fill="#58E6D9">
+      <animate attributeName="opacity" values="0.15;1;0.15" dur="3s" begin="1.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="18" cy="52" r="3" fill="#F5A524">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="2.4s" begin="0.6s" repeatCount="indefinite"/>
+    </circle>
+
+    <circle r="88" fill="none" stroke="#F5A524" stroke-opacity="0.35" stroke-width="1"/>
+  </g>
+
+  <!-- meta strip -->
+  <rect y="282" width="1200" height="58" fill="#0b1016"/>
+  <line x1="0" y1="282" x2="1200" y2="282" stroke="#1f2937" stroke-width="1"/>
+
+  <g font-family="'Cascadia Code','JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace" font-size="12.5" letter-spacing="1.2" fill="#8b949e">
+    <path d="M34 306 l5 5 l-5 5 l-5 -5 z" fill="#F5A524"/>
+    <text x="50" y="316">LOCATION: <tspan fill="#e6edf3">Dhaka, Bangladesh</tspan></text>
+
+    <path d="M300 306 l5 5 l-5 5 l-5 -5 z" fill="#F5A524"/>
+    <text x="316" y="316">CTF: <tspan fill="#e6edf3">ACERGION</tspan> — <tspan fill="#F5A524">#1 BD</tspan> · #169 GLOBAL</text>
+
+    <path d="M676 306 l5 5 l-5 5 l-5 -5 z" fill="#F5A524"/>
+    <text x="692" y="316">FOCUS: <tspan fill="#e6edf3">VAPT · SOC · THREAT HUNTING</tspan></text>
+
+    <circle cx="1040" cy="311" r="4.5" fill="#58E6D9">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="1054" y="316" fill="#58E6D9" font-weight="700">STATUS: ACTIVE</text>
+  </g>
+</svg>

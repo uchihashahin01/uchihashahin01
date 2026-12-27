@@ -1,32 +1,46 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:6C63FF,100:0d1117&height=220&section=header&text=UCHIHA%20SHAHIN&fontColor=58E6D9&fontSize=50&fontAlignY=35&desc=%F0%9F%94%90%20Security%20Analyst%20%E2%80%A2%20CTF%20Player%20%E2%80%A2%20SOC%20%E2%80%A2%20VAPT&descAlignY=55&descSize=18&descColor=c9d1d9&animation=twinkling" width="100%" />
+<!--
+  FIELD DOSSIER // README
+  amber = structure · cyan = signal · full interactive record: https://uchihashahin01.github.io/
+-->
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2500&pause=600&color=58E6D9&center=true&vCenter=true&width=700&lines=%24+whoami+%E2%86%92+Shahin+Alam;%24+cat+%2Fetc%2Fpassion+%E2%86%92+Offensive+Security;%24+nmap+-sV+ctftime.org+%E2%86%92+Team+ACERGION+%231+BD;%24+python3+exploit.py+%E2%86%92+Access+Granted+%F0%9F%94%93" alt="Typing SVG" />
+  <a href="https://uchihashahin01.github.io/"><img src="assets/hero.svg" alt="Field dossier — Md Shahin Alam (Uchiha Shahin), Information Security Administrator at City Bank PLC, CTF Team Lead at ACERGION, Dhaka Bangladesh" width="100%" /></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=uchihashahin01&label=Watchers&color=6C63FF&style=flat-square" alt="Profile views" />
-  <a href="https://github.com/uchihashahin01?tab=followers"><img src="https://img.shields.io/github/followers/uchihashahin01?label=Followers&style=flat-square&color=58E6D9&labelColor=0d1117" alt="followers" /></a>
-  <a href="https://ctftime.org/team/175853"><img src="https://img.shields.io/badge/CTFtime-Team%20ACERGION-58E6D9?style=flat-square&logo=hackthebox&logoColor=58E6D9&labelColor=0d1117" alt="CTFtime" /></a>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=F5A524&center=true&vCenter=true&width=760&lines=%24+whoami+%E2%86%92+Md+Shahin+Alam;%24+cat+%2Fetc%2Frole+%E2%86%92+Information+Security+Administrator+%40+City+Bank+PLC;%24+nmap+-sV+ctftime.org+%E2%86%92+ACERGION+%C2%B7+%231+BD+(2025)+%C2%B7+%23169+global;%24+tail+-f+%2Fvar%2Flog%2Fkernel_watch.log+%E2%86%92+monitoring+threats" alt="Terminal typing: whoami, role, CTF rank, kernel-watch log" />
+</p>
+
+<p align="center">
+  <a href="https://uchihashahin01.github.io/"><img src="https://img.shields.io/badge/OPEN_THE_LIVE_PORTFOLIO-uchihashahin01.github.io-F5A524?style=for-the-badge&labelColor=1f2937" alt="Open the live portfolio" /></a>
+  <img src="https://komarev.com/ghpvc/?username=uchihashahin01&label=Profile%20views&color=F5A524&style=flat-square" alt="Profile views" />
+  <a href="https://github.com/uchihashahin01?tab=followers"><img src="https://img.shields.io/github/followers/uchihashahin01?label=Followers&style=flat-square&color=58E6D9&labelColor=1f2937" alt="GitHub followers" /></a>
+</p>
+
+<p align="center"><sub><b>NOW</b> — Information Security Administrator @ City Bank PLC · building Kernel-Watch &amp; ThreatTriage · CTF with ACERGION · updated Dec 2026</sub></p>
+
+<p align="center">
+  <img src="assets/pulse.svg" alt="Live signal — ACERGION CTF standing (2025 final and current season), latest shipped repo, original repo count, last sync" width="100%" />
 </p>
 
 ---
 
-## `> cat /etc/about_me`
+## 01 // SUBJECT
 
 ```python
 #!/usr/bin/env python3
 
 class UchihaShahin:
     def __init__(self):
-        self.name       = "Md Shahin Alam"
-        self.alias      = "Uchiha Shahin"
-        self.role       = "Security Analyst | CTF Team Lead"
-        self.education  = "M.Sc. Cyber Security (APU, Malaysia)"
-        self.ctf_team   = "ACERGION — #1 Bangladesh (CTFtime 2025)"
-        self.website    = "https://uchihashahin01.github.io/"
-        self.focus      = ["SOC Monitoring", "VAPT", "Threat Hunting",
-                           "Reverse Engineering", "Binary Exploitation"]
+        self.name         = "Md Shahin Alam"
+        self.alias        = "Uchiha Shahin"
+        self.role         = "Information Security Administrator @ City Bank PLC"
+        self.ctf          = "CTF Team Lead — ACERGION (#1 BD · #169 global, CTFtime 2025)"
+        self.education    = "M.Sc. Cyber Security (University at Buffalo, NY)"
+        self.soc_training = "ELITE Live SOC Module — 50 lab hrs (Tecforte / APU, Malaysia)"
+        self.focus        = ["VAPT", "SOC Monitoring", "Threat Hunting",
+                             "Reverse Engineering", "Binary Exploitation"]
+        self.website      = "https://uchihashahin01.github.io/"
 
     def motto(self):
         return "I don't stop when I'm tired. I stop when I'm done."
@@ -36,146 +50,134 @@ me = UchihaShahin()
 
 ---
 
-## `> ls ~/arsenal/`
+## 02 // ARSENAL
 
 <table>
-<tr><td valign="top" width="50%">
+<tr>
+<td valign="top" width="50%">
 
-### 🔴 Offensive
-
-<p>
-  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=gnometerminal&logoColor=white" />
-  <img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
-  <img src="https://img.shields.io/badge/OSINT-1a1a2e?style=for-the-badge&logo=opsgenie&logoColor=58E6D9" />
-</p>
-
-</td><td valign="top" width="50%">
-
-### 🔵 Defensive
+### ◆ RED TEAM
 
 <p>
-  <img src="https://img.shields.io/badge/Wazuh%20SIEM-3C873A?style=for-the-badge&logo=wazuh&logoColor=white" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
-  <img src="https://img.shields.io/badge/Autopsy-333333?style=for-the-badge&logo=forensicarchitecture&logoColor=white" />
-  <img src="https://img.shields.io/badge/MITRE%20ATT%26CK-ED1C24?style=for-the-badge&logo=mitre&logoColor=white" />
-  <img src="https://img.shields.io/badge/Log%20Analysis-0d1117?style=for-the-badge&logo=elastic&logoColor=58E6D9" />
-  <img src="https://img.shields.io/badge/Incident%20Response-ff4444?style=for-the-badge&logo=pagerduty&logoColor=white" />
+  <img src="https://img.shields.io/badge/Burp%20Suite-F5A524?style=for-the-badge&logo=burpsuite&logoColor=0d1117" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/Metasploit-F5A524?style=for-the-badge&logo=metasploit&logoColor=0d1117" alt="Metasploit" />
+  <img src="https://img.shields.io/badge/Nmap-F5A524?style=for-the-badge" alt="Nmap" />
+  <img src="https://img.shields.io/badge/OWASP-F5A524?style=for-the-badge&logo=owasp&logoColor=0d1117" alt="OWASP" />
+  <img src="https://img.shields.io/badge/Kali%20Linux-F5A524?style=for-the-badge&logo=kalilinux&logoColor=0d1117" alt="Kali Linux" />
+  <img src="https://img.shields.io/badge/SQLMap-F5A524?style=for-the-badge" alt="SQLMap" />
+  <img src="https://img.shields.io/badge/Ghidra-F5A524?style=for-the-badge" alt="Ghidra" />
+  <img src="https://img.shields.io/badge/OSINT-F5A524?style=for-the-badge" alt="OSINT" />
 </p>
 
-</td></tr>
-<tr><td valign="top" width="50%">
+</td>
+<td valign="top" width="50%">
 
-### ⚙️ Languages
+### ◆ BLUE TEAM
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,bash,js,java,c,solidity&theme=dark" />
+  <img src="https://img.shields.io/badge/Wazuh%20SIEM-58E6D9?style=for-the-badge" alt="Wazuh SIEM" />
+  <img src="https://img.shields.io/badge/Splunk-58E6D9?style=for-the-badge&logo=splunk&logoColor=0d1117" alt="Splunk" />
+  <img src="https://img.shields.io/badge/Wireshark-58E6D9?style=for-the-badge&logo=wireshark&logoColor=0d1117" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/Elastic-58E6D9?style=for-the-badge&logo=elastic&logoColor=0d1117" alt="Elastic" />
+  <img src="https://img.shields.io/badge/Autopsy-58E6D9?style=for-the-badge" alt="Autopsy" />
+  <img src="https://img.shields.io/badge/MITRE%20ATT%26CK-58E6D9?style=for-the-badge" alt="MITRE ATT&amp;CK" />
+  <img src="https://img.shields.io/badge/YARA-58E6D9?style=for-the-badge" alt="YARA" />
+  <img src="https://img.shields.io/badge/VirusTotal-58E6D9?style=for-the-badge&logo=virustotal&logoColor=0d1117" alt="VirusTotal" />
 </p>
 
-</td><td valign="top" width="50%">
+</td>
+</tr>
+<tr>
+<td valign="top" width="50%">
 
-### 🛠️ Platforms & Tools
+### ◆ LANGUAGES
 
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,git,docker,github,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,bash,js,java,c,solidity&theme=dark" alt="Python, Bash, JavaScript, Java, C, Solidity" />
 </p>
 
-</td></tr>
+</td>
+<td valign="top" width="50%">
+
+### ◆ PLATFORMS &amp; TOOLS
+
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,git,docker,github,vscode&theme=dark" alt="Linux, Git, Docker, GitHub, VS Code" />
+</p>
+
+</td>
+</tr>
 </table>
 
 ---
 
-## `> cat /var/log/ctf_achievements.log`
+## 03 // RECORD
 
-```
-[2025-12-XX] 🏆 CTFtime — Team ACERGION — Ranked #1 in Bangladesh
-[2025-12-XX] 🥇 ASIS CTF Finals 2025 — Ranked 14/476
-[2025-12-XX] 🥇 hxp 39C3 CTF — Ranked 29/263
-[2025-11-XX] 🥇 Infobahn CTF 2025 — Ranked 11/803
-```
+| Season | Event | Placement | Detail |
+|:---:|---|---|---|
+| 2025 | **CTFtime Season** — Team ACERGION | 🏆 **#1 Bangladesh** · #169 global | 281.65 rating pts |
+| 2025 | **ASIS CTF Finals** | 14 / 476 | rating weight 100 |
+| 2025 | **hxp 39C3 CTF** | 29 / 263 | rating weight 98.14 |
+| 2025 | **Infobahn CTF** | 11 / 803 | rating weight 25 |
 
-<p>
-  <a href="https://ctftime.org/team/175853"><img src="https://img.shields.io/badge/View%20on%20CTFtime-Team%20ACERGION-58E6D9?style=for-the-badge&logo=hackthebox&logoColor=58E6D9&labelColor=0d1117" alt="CTFtime" /></a>
+Season 2026 is live — the current standing sits in the signal strip above. Full team record → [ACERGION on CTFtime](https://ctftime.org/team/175853).
+
+> [!TIP]
+> **Case files, interactive security lab, and full operational history live on the site → [uchihashahin01.github.io](https://uchihashahin01.github.io/)**
+
+---
+
+## 04 // OPERATIONS
+
+| # | Project | Function | Stack | Links |
+|:---:|---|---|---|---|
+| 01 | **ThreatTriage** | SOC log ingestion, 15+ detection rules + ML anomaly triage, IOC enrichment and MITRE ATT&CK-mapped incident reports | Python · FastAPI · React | [Source](https://github.com/uchihashahin01/ThreatTriage) · [Case file](https://uchihashahin01.github.io/) |
+| 02 | **Kernel-Watch** | eBPF syscall interception with AI threat analysis and a real-time SOC dashboard | eBPF · Node.js · React | [Source](https://github.com/uchihashahin01/kernal-watch) · [Case file](https://uchihashahin01.github.io/) |
+| 03 | **Auto-VAPT** | CI/CD pipeline that scans web apps for OWASP Top 10 flaws and ships compliance-ready reports | Python · Bash | [Source](https://github.com/uchihashahin01/Auto-VAPT) · [Case file](https://uchihashahin01.github.io/) |
+| 04 | **FlagTime** | Real-time CTF countdown dashboard fed by the CTFtime API with animated timers | JavaScript | [Live demo](https://uchihashahin01.github.io/FlagTime/) · [Source](https://github.com/uchihashahin01/FlagTime) |
+| 05 | **BankStack** | Unified Wazuh XDR + Splunk SIEM banking SOC with 60+ rules for SWIFT, MFS, BEFTN, RTGS and BB ICT v4.0 compliance | Wazuh · Splunk · Python | [Source](https://github.com/uchihashahin01/BankStack) |
+| 06 | **DupliFlag** | Per-challenge CTF flag tracker with instant duplicate-submission detection | JavaScript | [Source](https://github.com/uchihashahin01/dupli-flag-checker) |
+
+<p align="center">
+  <a href="https://github.com/uchihashahin01?tab=repositories"><img src="https://img.shields.io/badge/ALL_REPOSITORIES-1f2937?style=for-the-badge&logo=github&logoColor=c9d1d9" alt="All repositories" /></a>
+  <a href="https://uchihashahin01.github.io/"><img src="https://img.shields.io/badge/FULL_PORTFOLIO-uchihashahin01.github.io-F5A524?style=for-the-badge&labelColor=1f2937" alt="Full portfolio" /></a>
 </p>
 
 ---
 
-## `> tree ~/projects/`
-
-<details open>
-<summary><b>🔍 ThreatTriage — Automated SOC Alert & Log Analysis Engine</b></summary>
-<br>
-<blockquote>
-Python-based automation for ingesting syslog, HTTP, and DB logs — integrated with VirusTotal & AlienVault APIs to validate SIEM alerts and cut false positives. Real-time dashboards for SOC analysts.
-</blockquote>
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/VirusTotal-394EFF?style=flat-square&logo=virustotal&logoColor=white" />
-  <img src="https://img.shields.io/badge/SIEM-6C63FF?style=flat-square&logo=elastic&logoColor=white" />
-</p>
-</details>
-
-<details open>
-<summary><b>🛡️ Kernel-Watch — Real-Time Linux Threat Detection (eBPF + AI)</b></summary>
-<br>
-<blockquote>
-System-level defense framework for memory integrity monitoring and kernel tamper detection. AI-driven intrusion detection with incident reports mapped to MITRE ATT&CK techniques.
-</blockquote>
-<p>
-  <img src="https://img.shields.io/badge/eBPF-FF6600?style=flat-square&logo=linux&logoColor=white" />
-  <img src="https://img.shields.io/badge/AI%2FML-000000?style=flat-square&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/MITRE%20ATT%26CK-ED1C24?style=flat-square&logo=mitre&logoColor=white" />
-</p>
-</details>
-
-<details open>
-<summary><b>⚡ Auto-VAPT — CI/CD Integrated Vulnerability Scanner</b></summary>
-<br>
-<blockquote>
-Automated VAPT pipeline that scans for OWASP Top 10 flaws in web apps. Simulates real-world attack vectors with Python and Bash, generates severity-rated mitigation reports.
-</blockquote>
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" />
-  <img src="https://img.shields.io/badge/OWASP-000000?style=flat-square&logo=owasp&logoColor=white" />
-</p>
-</details>
-
----
-
-## `> neofetch`
+## 05 // TELEMETRY
 
 <table align="center">
   <tr>
     <td>
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=uchihashahin01&theme=github_dark&bg_color=0d1117&title_color=58E6D9&text_color=c9d1d9&icon_color=6C63FF&border_color=0d1117" height="200" alt="GitHub stats" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=uchihashahin01&theme=github_dark&bg_color=0d1117&title_color=F5A524&text_color=c9d1d9&icon_color=58E6D9&border_color=1f2937" height="190" alt="GitHub stats" />
     </td>
     <td>
-      <img src="https://streak-stats.demolab.com/?user=uchihashahin01&hide_border=true&background=0d1117&ring=6C63FF&fire=58E6D9&currStreakLabel=58E6D9&sideLabels=c9d1d9&currStreakNum=58E6D9&sideNums=6C63FF&dates=555555" height="200" alt="streak" />
+      <img src="https://streak-stats.demolab.com/?user=uchihashahin01&hide_border=false&background=0d1117&border=1f2937&stroke=1f2937&ring=F5A524&fire=58E6D9&currStreakLabel=F5A524&currStreakNum=58E6D9&sideLabels=c9d1d9&sideNums=F5A524&dates=6b7280" height="190" alt="Contribution streak" />
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/uchihashahin01/uchihashahin01/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake" />
+  <img src="https://raw.githubusercontent.com/uchihashahin01/uchihashahin01/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution grid snake" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=uchihashahin01&theme=github_dark&bg_color=0d1117&title_color=58E6D9&text_color=c9d1d9&icon_color=6C63FF&border_color=0d1117&chart_color=6C63FF" alt="Top languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=uchihashahin01&theme=github_dark&bg_color=0d1117&title_color=F5A524&text_color=c9d1d9&border_color=1f2937&chart_color=F5A524" height="190" alt="Repositories per language" />
 </p>
 
 ---
 
-## `> ping shahin`
+## 06 // CONTACT
 
 <p align="center">
-  <a href="https://uchihashahin01.github.io/"><img src="https://img.shields.io/badge/🌐%20Website-uchihashahin01.github.io-0d1117?style=for-the-badge&labelColor=6C63FF" alt="Website" /></a>
-  <a href="https://linkedin.com/in/uchihashahin"><img src="https://img.shields.io/badge/LinkedIn-Shahin%20Alam-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://uchihashahin01.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-uchihashahin01.github.io-F5A524?style=for-the-badge&labelColor=1f2937" alt="Portfolio website" /></a>
+  <a href="https://linkedin.com/in/uchihashahin"><img src="https://img.shields.io/badge/LinkedIn-in%2Fuchihashahin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:mshahinalam.cs@gmail.com"><img src="https://img.shields.io/badge/Email-mshahinalam.cs-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://twitter.com/uchiha_shahin"><img src="https://img.shields.io/badge/Twitter-uchiha__shahin-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" /></a>
+  <a href="https://twitter.com/uchiha_shahin"><img src="https://img.shields.io/badge/X-uchiha__shahin-1f2937?style=for-the-badge&logo=x&logoColor=white&labelColor=0d1117" alt="X (Twitter)" /></a>
   <a href="https://tryhackme.com/p/mshahinalam"><img src="https://img.shields.io/badge/TryHackMe-mshahinalam-FF5722?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" /></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:6C63FF,100:0d1117&height=120&section=footer" width="100%" />
+<p align="center">
+  <a href="https://uchihashahin01.github.io/"><img src="assets/footer.svg" alt="End of dossier — full record at uchihashahin01.github.io" width="100%" /></a>
+</p>
