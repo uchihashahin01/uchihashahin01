@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="heroTitle heroDesc">
-  <title id="heroTitle">Field dossier — Md Shahin Alam (Uchiha Shahin)</title>
-  <desc id="heroDesc">Information Security Administrator at City Bank PLC, CTF Team Lead at ACERGION. Located in Dhaka, Bangladesh.</desc>
+  <title id="heroTitle">Field dossier — Md Shahin Alam (Uchiha Shahin), red team profile</title>
+  <desc id="heroDesc">Red team dossier: Information Security Administrator at City Bank PLC, CTF Team Lead at ACERGION. Red team, VAPT, reverse engineering. Located in Dhaka, Bangladesh.</desc>
 
   <defs>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
@@ -20,7 +20,7 @@
   <!-- classification strip -->
   <rect width="1200" height="34" fill="#F5A524"/>
   <g font-family="'Cascadia Code','JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace" font-size="12.5" font-weight="800" fill="#0d1117" letter-spacing="2.2">
-    <text x="28" y="22">FIELD DOSSIER // SECURITY PROFILE</text>
+    <text x="28" y="22">FIELD DOSSIER // RED TEAM PROFILE</text>
     <text x="1172" y="22" text-anchor="end">FILE 01 · TLP:GREEN · REV 2026-12</text>
   </g>
 
@@ -37,7 +37,7 @@
     </rect>
 
     <text x="48" y="228" font-size="19" fill="#e6edf3" font-weight="600">Information Security Administrator @ City Bank PLC</text>
-    <text x="48" y="256" font-size="14.5" fill="#8b949e" letter-spacing="1.4">CTF TEAM LEAD @ ACERGION  ·  VAPT  ·  SOC  ·  THREAT HUNTING</text>
+    <text x="48" y="256" font-size="14.5" fill="#8b949e" letter-spacing="1.4">CTF TEAM LEAD @ ACERGION  ·  RED TEAM  ·  VAPT  ·  REVERSE ENGINEERING</text>
   </g>
 
   <!-- radar -->
@@ -78,8 +78,8 @@
     <path d="M300 306 l5 5 l-5 5 l-5 -5 z" fill="#F5A524"/>
     <text x="316" y="316">CTF: <tspan fill="#e6edf3">ACERGION</tspan> — <tspan fill="#F5A524">#1 BD</tspan> · #169 GLOBAL</text>
 
-    <path d="M676 306 l5 5 l-5 5 l-5 -5 z" fill="#F5A524"/>
-    <text x="692" y="316">FOCUS: <tspan fill="#e6edf3">VAPT · SOC · THREAT HUNTING</tspan></text>
+    <path d="M660 306 l5 5 l-5 5 l-5 -5 z" fill="#F5A524"/>
+    <text x="676" y="316">FOCUS: <tspan fill="#e6edf3">RED TEAM · VAPT · REVERSING</tspan></text>
 
     <circle cx="1040" cy="311" r="4.5" fill="#58E6D9">
       <animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/>

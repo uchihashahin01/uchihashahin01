@@ -1,23 +1,23 @@
 <!--
-  FIELD DOSSIER // README
-  amber = structure · cyan = signal · full interactive record: https://uchihashahin01.github.io/
+  FIELD DOSSIER // RED TEAM PROFILE
+  amber = offense · cyan = defense · full interactive record: https://uchihashahin01.github.io/
 -->
 
 <p align="center">
-  <a href="https://uchihashahin01.github.io/"><img src="assets/hero.svg" alt="Field dossier — Md Shahin Alam (Uchiha Shahin), Information Security Administrator at City Bank PLC, CTF Team Lead at ACERGION, Dhaka Bangladesh" width="100%" /></a>
+  <a href="https://uchihashahin01.github.io/"><img src="assets/hero.svg" alt="Red team field dossier — Md Shahin Alam (Uchiha Shahin), Information Security Administrator at City Bank PLC, CTF Team Lead at ACERGION, red team, VAPT, reverse engineering, Dhaka Bangladesh" width="100%" /></a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=F5A524&center=true&vCenter=true&width=760&lines=%24+whoami+%E2%86%92+Md+Shahin+Alam;%24+cat+%2Fetc%2Frole+%E2%86%92+Information+Security+Administrator+%40+City+Bank+PLC;%24+nmap+-sV+ctftime.org+%E2%86%92+ACERGION+%C2%B7+%231+BD+(2025)+%C2%B7+%23169+global;%24+tail+-f+%2Fvar%2Flog%2Fkernel_watch.log+%E2%86%92+monitoring+threats" alt="Terminal typing: whoami, role, CTF rank, kernel-watch log" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=F5A524&center=true&vCenter=true&width=880&lines=%24%20whoami%20%E2%86%92%20Md%20Shahin%20Alam;%24%20cat%20%2Fetc%2Frole%20%E2%86%92%20Information%20Security%20Administrator%20%40%20City%20Bank%20PLC;%24%20nmap%20-sV%20ctftime.org%20%E2%86%92%20ACERGION%20%C2%B7%20%231%20BD%20%282025%29%20%C2%B7%20%23169%20global;%24%20cat%20%2Fetc%2Ffocus%20%E2%86%92%20Red%20Team%20%C2%B7%20VAPT%20%C2%B7%20Reverse%20Engineering" alt="Terminal typing: whoami, role, CTF rank, red team focus" />
 </p>
 
 <p align="center">
-  <a href="https://uchihashahin01.github.io/"><img src="https://img.shields.io/badge/OPEN_THE_LIVE_PORTFOLIO-uchihashahin01.github.io-F5A524?style=for-the-badge&labelColor=1f2937" alt="Open the live portfolio" /></a>
-  <img src="https://komarev.com/ghpvc/?username=uchihashahin01&label=Profile%20views&color=F5A524&style=flat-square" alt="Profile views" />
-  <a href="https://github.com/uchihashahin01?tab=followers"><img src="https://img.shields.io/github/followers/uchihashahin01?label=Followers&style=flat-square&color=58E6D9&labelColor=1f2937" alt="GitHub followers" /></a>
+  <a href="https://uchihashahin01.github.io/"><img src="https://img.shields.io/badge/OPEN_THE_LIVE_PORTFOLIO-uchihashahin01.github.io-F5A524?style=for-the-badge&labelColor=555" alt="Open the live portfolio" /></a>
+  <img src="https://komarev.com/ghpvc/?username=uchihashahin01&label=PROFILE%20VIEWS&color=F5A524&style=for-the-badge" alt="Profile views" />
+  <a href="https://github.com/uchihashahin01?tab=followers"><img src="https://img.shields.io/github/followers/uchihashahin01?label=FOLLOWERS&style=for-the-badge&color=58E6D9&labelColor=555" alt="GitHub followers" /></a>
 </p>
 
-<p align="center"><sub><b>NOW</b> — Information Security Administrator @ City Bank PLC · building Kernel-Watch &amp; ThreatTriage · CTF with ACERGION · updated Dec 2026</sub></p>
+<p align="center"><sub><b>NOW</b> — Information Security Administrator @ City Bank PLC · shipping Auto-VAPT, Kernel-Watch &amp; ThreatTriage · CTF with ACERGION · updated Dec 2026</sub></p>
 
 <p align="center">
   <img src="assets/pulse.svg" alt="Live signal — ACERGION CTF standing (2025 final and current season), latest shipped repo, original repo count, last sync" width="100%" />
@@ -38,8 +38,9 @@ class UchihaShahin:
         self.ctf          = "CTF Team Lead — ACERGION (#1 BD · #169 global, CTFtime 2025)"
         self.education    = "M.Sc. Cyber Security (University at Buffalo, NY)"
         self.soc_training = "ELITE Live SOC Module — 50 lab hrs (Tecforte / APU, Malaysia)"
-        self.focus        = ["VAPT", "SOC Monitoring", "Threat Hunting",
-                             "Reverse Engineering", "Binary Exploitation"]
+        self.focus        = ["Red Team", "VAPT", "Reverse Engineering",
+                             "Binary Exploitation", "SOC Monitoring", "Threat Hunting"]
+        self.mindset      = "Break it → prove the impact → write the detection"
         self.website      = "https://uchihashahin01.github.io/"
 
     def motto(self):
@@ -52,27 +53,20 @@ me = UchihaShahin()
 
 ## 02 // ARSENAL
 
-<table>
-<tr>
-<td valign="top" width="50%">
-
 ### ◆ RED TEAM
 
 <p>
   <img src="https://img.shields.io/badge/Burp%20Suite-F5A524?style=for-the-badge&logo=burpsuite&logoColor=0d1117" alt="Burp Suite" />
   <img src="https://img.shields.io/badge/Metasploit-F5A524?style=for-the-badge&logo=metasploit&logoColor=0d1117" alt="Metasploit" />
   <img src="https://img.shields.io/badge/Nmap-F5A524?style=for-the-badge" alt="Nmap" />
-  <img src="https://img.shields.io/badge/OWASP-F5A524?style=for-the-badge&logo=owasp&logoColor=0d1117" alt="OWASP" />
-  <img src="https://img.shields.io/badge/Kali%20Linux-F5A524?style=for-the-badge&logo=kalilinux&logoColor=0d1117" alt="Kali Linux" />
   <img src="https://img.shields.io/badge/SQLMap-F5A524?style=for-the-badge" alt="SQLMap" />
   <img src="https://img.shields.io/badge/Ghidra-F5A524?style=for-the-badge" alt="Ghidra" />
+  <img src="https://img.shields.io/badge/Kali%20Linux-F5A524?style=for-the-badge&logo=kalilinux&logoColor=0d1117" alt="Kali Linux" />
+  <img src="https://img.shields.io/badge/OWASP-F5A524?style=for-the-badge&logo=owasp&logoColor=0d1117" alt="OWASP" />
   <img src="https://img.shields.io/badge/OSINT-F5A524?style=for-the-badge" alt="OSINT" />
 </p>
 
-</td>
-<td valign="top" width="50%">
-
-### ◆ BLUE TEAM
+### ◆ BLUE TEAM / SOC
 
 <p>
   <img src="https://img.shields.io/badge/Wazuh%20SIEM-58E6D9?style=for-the-badge" alt="Wazuh SIEM" />
@@ -85,33 +79,15 @@ me = UchihaShahin()
   <img src="https://img.shields.io/badge/VirusTotal-58E6D9?style=for-the-badge&logo=virustotal&logoColor=0d1117" alt="VirusTotal" />
 </p>
 
-</td>
-</tr>
-<tr>
-<td valign="top" width="50%">
-
-### ◆ LANGUAGES
+### ◆ LANGUAGES &amp; TOOLS
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,bash,js,java,c,solidity&theme=dark" alt="Python, Bash, JavaScript, Java, C, Solidity" />
+  <img src="https://skillicons.dev/icons?i=python,bash,js,java,c,solidity,linux,git,docker,github,vscode&theme=dark" alt="Python, Bash, JavaScript, Java, C, Solidity, Linux, Git, Docker, GitHub, VS Code" />
 </p>
-
-</td>
-<td valign="top" width="50%">
-
-### ◆ PLATFORMS &amp; TOOLS
-
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,git,docker,github,vscode&theme=dark" alt="Linux, Git, Docker, GitHub, VS Code" />
-</p>
-
-</td>
-</tr>
-</table>
 
 ---
 
-## 03 // RECORD
+## 03 // CTF RECORD
 
 | Season | Event | Placement | Detail |
 |:---:|---|---|---|
@@ -123,20 +99,20 @@ me = UchihaShahin()
 Season 2026 is live — the current standing sits in the signal strip above. Full team record → [ACERGION on CTFtime](https://ctftime.org/team/175853).
 
 > [!TIP]
-> **Case files, interactive security lab, and full operational history live on the site → [uchihashahin01.github.io](https://uchihashahin01.github.io/)**
+> **Case files, interactive lab, and the full operational history live on the site → [uchihashahin01.github.io](https://uchihashahin01.github.io/)**
 
 ---
 
 ## 04 // OPERATIONS
 
-| # | Project | Function | Stack | Links |
-|:---:|---|---|---|---|
-| 01 | **ThreatTriage** | SOC log ingestion, 15+ detection rules + ML anomaly triage, IOC enrichment and MITRE ATT&CK-mapped incident reports | Python · FastAPI · React | [Source](https://github.com/uchihashahin01/ThreatTriage) · [Case file](https://uchihashahin01.github.io/) |
-| 02 | **Kernel-Watch** | eBPF syscall interception with AI threat analysis and a real-time SOC dashboard | eBPF · Node.js · React | [Source](https://github.com/uchihashahin01/kernal-watch) · [Case file](https://uchihashahin01.github.io/) |
-| 03 | **Auto-VAPT** | CI/CD pipeline that scans web apps for OWASP Top 10 flaws and ships compliance-ready reports | Python · Bash | [Source](https://github.com/uchihashahin01/Auto-VAPT) · [Case file](https://uchihashahin01.github.io/) |
-| 04 | **FlagTime** | Real-time CTF countdown dashboard fed by the CTFtime API with animated timers | JavaScript | [Live demo](https://uchihashahin01.github.io/FlagTime/) · [Source](https://github.com/uchihashahin01/FlagTime) |
-| 05 | **BankStack** | Unified Wazuh XDR + Splunk SIEM banking SOC with 60+ rules for SWIFT, MFS, BEFTN, RTGS and BB ICT v4.0 compliance | Wazuh · Splunk · Python | [Source](https://github.com/uchihashahin01/BankStack) |
-| 06 | **DupliFlag** | Per-challenge CTF flag tracker with instant duplicate-submission detection | JavaScript | [Source](https://github.com/uchihashahin01/dupli-flag-checker) |
+| # | Op | Project | Function | Stack | Links |
+|:---:|:---:|---|---|---|---|
+| 01 | **RED** | **Auto-VAPT** | CI/CD pipeline that scans web apps for OWASP Top 10 flaws and ships compliance-ready reports | Python · Bash | [Source](https://github.com/uchihashahin01/Auto-VAPT) · [Case file](https://uchihashahin01.github.io/) |
+| 02 | **CTF** | **FlagTime** | Real-time CTF countdown dashboard fed by the CTFtime API with animated timers | JavaScript | [Live demo](https://uchihashahin01.github.io/FlagTime/) · [Source](https://github.com/uchihashahin01/FlagTime) |
+| 03 | **CTF** | **DupliFlag** | Per-challenge CTF flag tracker with instant duplicate-submission detection | JavaScript | [Source](https://github.com/uchihashahin01/dupli-flag-checker) |
+| 04 | **BLUE** | **ThreatTriage** | SOC log ingestion, 15+ detection rules + ML anomaly triage, IOC enrichment and MITRE ATT&CK-mapped incident reports | Python · FastAPI · React | [Source](https://github.com/uchihashahin01/ThreatTriage) · [Case file](https://uchihashahin01.github.io/) |
+| 05 | **BLUE** | **Kernel-Watch** | eBPF syscall interception with AI threat analysis and a real-time SOC dashboard | eBPF · Node.js · React | [Source](https://github.com/uchihashahin01/kernal-watch) · [Case file](https://uchihashahin01.github.io/) |
+| 06 | **BLUE** | **BankStack** | Unified Wazuh XDR + Splunk SIEM banking SOC with 60+ rules for SWIFT, MFS, BEFTN, RTGS and BB ICT v4.0 compliance | Wazuh · Splunk · Python | [Source](https://github.com/uchihashahin01/BankStack) |
 
 <p align="center">
   <a href="https://github.com/uchihashahin01?tab=repositories"><img src="https://img.shields.io/badge/ALL_REPOSITORIES-1f2937?style=for-the-badge&logo=github&logoColor=c9d1d9" alt="All repositories" /></a>
